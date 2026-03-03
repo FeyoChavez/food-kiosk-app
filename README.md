@@ -7,17 +7,12 @@ A comprehensive Full Stack solution for automated ordering and real-time kitchen
 
 ## 🛠️ Technical Stack
 
-Framework: Next.js (App Router) & TypeScript
-
-Database & ORM: PostgreSQL & Prisma
-
-State Management: Zustand (Cart & Global UI)
-
-Validation & Schema: Zod
-
-Media Storage: Cloudinary (Product Images)
-
-Styling: Tailwind CSS
+* **Framework:** Next.js (App Router) & TypeScript
+* **Database & ORM:** PostgreSQL & Prisma
+* **State Management:** Zustand (Cart & Global UI)
+* **Validation & Schema:** Zod
+* **Media Storage:** Cloudinary (Product Images)
+* **Styling:** Tailwind CSS
 
 
 ## 🖥️ Project Interfaces
@@ -42,39 +37,28 @@ A customer-facing screen that displays the last 6 completed orders in real-time,
 
 ## ⚡ Engineering Highlights
 
-Hybrid Architecture: Strategic use of Server Components for SEO/Performance and Client Components for interactivity.
-
-Data Integrity: Strict schema validation using Zod for both API routes and form handling.
-
-Real-time Synchronization: Efficient revalidation patterns to ensure orders and inventory are always up to date.
-
-Asset Management: Integrated Cloudinary SDK for optimized image uploading and delivery.
+* **Hybrid Architecture:** Strategic use of Server Components for SEO/Performance and Client Components for interactivity.
+* **Data Integrity:** Strict schema validation using Zod for both API routes and form handling.
+* **Real-time Synchronization:** Efficient revalidation patterns to ensure orders and inventory are always up to date.
+* **Asset Management:** Integrated Cloudinary SDK for optimized image uploading and delivery.
 
 ## 🚀 Local Setup
 
-git clone https://github.com/FeyoChavez/food-kiosk-app.git
-
-npm install
+* `git clone https://github.com/FeyoChavez/food-kiosk-app.git`
+* `npm install`
 
 ### Environment Configuration
-
-Create a .env file based on the provided .env.example:
+* Create a `.env` file based on the provided `.env.example`:
 
 ### Plaintext
-
-DATABASE_URL="your_postgresql_url"
-
-CLOUDINARY_CLOUD_NAME="your_cloud_name"
-
-CLOUDINARY_API_KEY="your_api_key"
+* `DATABASE_URL="your_postgresql_url"`
+* `CLOUDINARY_CLOUD_NAME="your_cloud_name"`
+* `CLOUDINARY_API_KEY="your_api_key"`
 
 ### Bash
-
-npx prisma generate
-
-npx prisma db push
-
-npm run dev
+* `npx prisma generate`
+* `npx prisma db push`
+* `npm run dev`
 
 
 ## 📝 Key Learning
